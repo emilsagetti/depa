@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Укажите DEPALAW, название материала, URL и версию."
+title: "DEPALAW · База знаний для ИИ"
+type: software
+authors:
+  - name: "DEPALAW"
+version: "0.3.0"
+date-released: 2026-12-17
+url: "https://depalaw.ru/ai/"

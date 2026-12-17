@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "depalaw": {
+      "command": "node",
+      "args": [
+        "/Users/name/Tools/depalaw-legal-workflows/scripts/ai-library-mcp.mjs"
+      ]
+    }
+  }
+}

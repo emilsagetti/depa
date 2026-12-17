@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "title": "Частичная оплата и платёж без номера УПД",
+  "sources": [
+    {
+      "id": "contract",
+      "title": "Договор № У-24",
+      "location": "стр. 2, п. 4",
+      "excerpt": "Платёж связан с УПД, если его номер указан в назначении. Возврат подтверждается подписанным актом."
+    },
+    {
+      "id": "s1",
+      "title": "УПД № 101",
+      "location": "стр. 1, строка 1",
+      "excerpt": "Поставка на 180 000 ₽. Отметки обеих сторон присутствуют."
+    },
+    {
+      "id": "s2",
+      "title": "УПД № 102",
+      "location": "стр. 1, строка 1",
+      "excerpt": "Поставка на 120 000 ₽. Отметки обеих сторон присутствуют."
+    },
+    {
+      "id": "p1",
+      "title": "Банковская выписка",
+      "location": "строка 14",
+      "excerpt": "75 000 ₽. Назначение платежа: «Оплата по УПД № 101»."
+    },
+    {
+      "id": "p2",
+      "title": "Банковская выписка",
+      "location": "строка 27",
+      "excerpt": "40 000 ₽. Назначение платежа: «За товар». Номер УПД отсутствует."
+    }
+  ],
+  "contracts": [
+    {
+      "sourceId": "contract",
+      "status": "confirmed"
+    }
+  ],
+  "shipments": [
+    {
+      "id": "101",
+      "amountKopecks": 18000000,
+      "sourceId": "s1",
+      "status": "confirmed",
+      "currency": "RUB"
+    },
+    {
+      "id": "102",
+      "amountKopecks": 12000000,
+      "sourceId": "s2",
+      "status": "confirmed",
+      "currency": "RUB"
+    }
+  ],
+  "payments": [
+    {
+      "id": "14",
+      "amountKopecks": 7500000,
+      "sourceId": "p1",
+      "shipmentId": "101",
+      "status": "confirmed",
+      "currency": "RUB"
+    },
+    {
+      "id": "27",
+      "amountKopecks": 4000000,
+      "sourceId": "p2",
+      "shipmentId": null,
+      "status": "confirmed",
+      "currency": "RUB"
+    }
+  ],
+  "returns": []
+}
